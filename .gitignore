@@ -1,0 +1,7 @@
+# Root gitignore
+node_modules/
+dist/
+.env
+backend/credentials.json
+.DS_Store
+*.log
